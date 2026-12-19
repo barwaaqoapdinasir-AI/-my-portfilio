@@ -1,242 +1,248 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Barwaako apdinasir - Full-stack Developer specializing in web development and creating beautiful user interfaces. View my portfolio and projects." />
-  <meta name="keywords" content="Barwaako apdinasir, Frontend Developer, Web Development, UI/UX, JavaScript, React" />
-  <meta name="author" content="Barwaako apdinasir" />
-  <title>Barwaako apdinasir | Frontend Developer</title>
-
-  <!-- Google Fonts -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barwaaqo Apdinaasir — UI/UX Designer Portfolio">
+  <title>Barwaaqo Apdinaasir | UI/UX Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
-    rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- Navigation -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <div class="logo">
-        <span class="logo-icon">BA</span>
-        <span class="logo-text">Barwaako apdinasir</span>
-      </div>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero" class="nav-link">Home</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
-          <span class="theme-icon">🌙</span>
-        </button>
-        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
-          <span class="hamburger"></span>
-        </button>
-      </div>
-    </div>
-  </nav>
+  <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Hero Section -->
-  <header class="hero" id="hero">
-    <div class="hero-background">
-      <div class="gradient-orb orb-1"></div>
-      <div class="gradient-orb orb-2"></div>
-      <div class="gradient-orb orb-3"></div>
-    </div>
-    <div class="hero-content">
-      <div class="profile-container">
-        <div class="profile-ring"></div>
-        <img src="BR.jpg" alt="Barwaako apdinasir" class="profile-pic" />
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home">BA<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☼</button>
       </div>
-      <h1 class="hero-title">
-        <span class="greeting">Hi, I'm</span>
-        <span class="name">Barwaako apdinasir</span>
-      </h1>
-      <p class="hero-subtitle"></p> frontend Developer</p>
-      <p class="hero-description">
-        Crafting innovative digital experiences with cutting-edge technologies
-      </p>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-      </div>
-      <div class="social-links">
-        <a href="https://github.com/barwaaqoapdinasir-AI" target="_blank" rel="noopener noreferrer" class="social-link"
-          aria-label="GitHub">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path
-              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-          </svg>
-        </a>
-        <a href="mailto:barwaaqoapdinasir@gmail.com" class="social-link" aria-label="Email">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-            <polyline points="22,6 12,13 2,6" />
-          </svg>
-        </a>
-      </div>
-    </div>
-    <div class="scroll-indicator">
-      <span class="scroll-arrow">↓</span>
-    </div>
+    </nav>
   </header>
 
-  <!-- About Section -->
-  <section class="about" id="about">
-    <div class="section-container">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-content">
-        <div class="about-text">
-          <p class="about-intro">
-            I am a passionate <strong>Frontend Developer</strong>
-            who thrives on building innovative web applications and creating beautiful, responsive user interfaces.
-          </p>
-          <p>
-            With a strong foundation in frontend technologies and modern JavaScript frameworks,
-            I create user-friendly digital solutions that are not only visually
-            stunning but also performant and accessible.
-          </p>
-          <p>
-            From dynamic single-page applications to intuitive dashboards and interactive components,
-            I bring ideas to life with clean code and modern technologies.
-          </p>
+  <main>
+    <!-- HOME -->
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">AVAILABLE FOR OPPORTUNITIES</p>
+        <p class="intro">Hello, I'm</p>
+
+        <h1>Barwaaqo<br><span>Apdinaasir.</span></h1>
+
+        <h2 class="hero-subtitle">UI/UX Designer</h2>
+
+        <p class="hero-description">
+          I design creative, modern, and user-friendly digital experiences.
+          My goal is to create simple and meaningful designs that solve
+          real user problems.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">Explore My Work ↗</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
         </div>
-        <div class="about-stats">
-          <div class="stat-card">
-            <div class="stat-number" id="projectCount">9+</div>
-            <div class="stat-label">Projects</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number">3+</div>
-            <div class="stat-label">Years Experience</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-number">100%</div>
-            <div class="stat-label">Commitment</div>
-          </div>
+
+        <div class="social-links">
+          <a href="https://github.com/barwaaqoapdinasir-AI"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+          <a href="https://www.linkedin.com/in/barwako-apdinaasir-1928103a1"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Skills Section -->
-  <section class="skills" id="skills">
-    <div class="section-container">
-      <h2 class="section-title">Tech Stack</h2>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="BR.JPG" alt="Barwaaqo Apdinaasir">
+          <div class="portrait-fallback">BA</div>
+        </div>
+        <div class="floating-note">✦ Design with purpose</div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+
+      <div class="about-card">
+        <p>
+          I am Barwaaqo Apdinaasir, a passionate UI/UX Designer interested
+          in creating attractive, accessible, and user-friendly digital
+          experiences. I enjoy designing clean interfaces, understanding
+          user needs, and turning ideas into useful digital solutions.
+          I am also interested in web development and technology.
+        </p>
+
+        <div class="about-facts">
+          <div><strong>01</strong><span>Creative Design</span></div>
+          <div><strong>02</strong><span>User Experience</span></div>
+          <div><strong>03</strong><span>Continuous Learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I DO</p>
+        <h2>My <span>Skills</span></h2>
+      </div>
+
       <div class="skills-grid">
-        <div class="skill-card">
-          <div class="skill-icon">🎨</div>
-          <h3>Frontend</h3>
-          <div class="skill-tags">
-            <span class="tag">HTML/CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">React</span>
+        <article class="skill-card">
+          <div class="skill-icon">✳</div>
+          <h3>UI Design</h3>
+          <p>Creating clean, attractive, and modern user interfaces.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>UX Design</h3>
+          <p>Understanding users and designing easy experiences.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">◇</div>
+          <h3>Web Development</h3>
+          <p>HTML, CSS, and JavaScript for website development.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">◎</div>
+          <h3>Responsive Design</h3>
+          <p>Designing websites for mobile, tablet, and desktop.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Networking</h3>
+          <p>Basic networking and network administration skills.</p>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-icon">✦</div>
+          <h3>Problem Solving</h3>
+          <p>Finding creative solutions to digital challenges.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">MY RECENT WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-art art-one">
+            <span>01 / WEB SYSTEM</span>
+            <strong>AquaWatch</strong>
+            <small>Water Monitoring System</small>
           </div>
+          <div class="project-info">
+            <h3>Water Monitoring System</h3>
+            <p>
+              A system concept that helps households report water problems
+              and monitor report status.
+            </p>
+            <span class="tag">UI/UX · Web Design</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-two">
+            <span>02 / WEB SOLUTION</span>
+            <strong>Women<br>Empowerment</strong>
+            <small>Business Support Platform</small>
+          </div>
+          <div class="project-info">
+            <h3>Women Empowerment Platform</h3>
+            <p>
+              A web solution concept supporting women-owned businesses
+              and business opportunities.
+            </p>
+            <span class="tag">UI/UX · Research</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-three">
+            <span>03 / PERSONAL WEBSITE</span>
+            <strong>Portfolio</strong>
+            <small>Personal Portfolio Website</small>
+          </div>
+          <div class="project-info">
+            <h3>Personal Portfolio</h3>
+            <p>
+              A personal website presenting my skills, interests,
+              projects, and contact information.
+            </p>
+            <span class="tag">UI/UX · Frontend</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Let's Work<br><span>Together.</span></h2>
+          <p class="contact-copy">
+            Have an idea or project? Feel free to contact me.
+            I would be happy to connect with you.
+          </p>
         </div>
-        <div class="skill-card">
-          <div class="skill-icon">⚙️</div>
-          <h3>Backend</h3>
-          <div class="skill-tags">
-            <span class="tag">PHP</span>
-            <span class="tag">Python</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">APIs</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon">🗄️</div>
-          <h3>Database</h3>
-          <div class="skill-tags">
-            <span class="tag">MySQL</span>
-            <span class="tag">MongoDB</span>
-            <span class="tag">PostgreSQL</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon">🌐</div>
-          <h3>Network & Tools</h3>
-          <div class="skill-tags">
-            <span class="tag">Git</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Network Admin</span>
-            <span class="tag">Security</span>
-          </div>
+
+        <div class="contact-links">
+          <a href="mailto:barwaaqoapdinaasir@gmail.com">
+            <span>Email</span>
+            <strong>barwaaqoapdinaasir@gmail.com ↗</strong>
+          </a>
+
+          <a href="https://www.linkedin.com/in/barwako-apdinaasir-1928103a1"
+             target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <strong>Visit My LinkedIn ↗</strong>
+          </a>
+
+          <a href="https://github.com/barwaaqoapdinasir-AI"
+             target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <strong>Visit My GitHub ↗</strong>
+          </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Projects Section -->
-  <section class="projects" id="projects">
-    <div class="section-container">
-      <h2 class="section-title">Featured Projects</h2>
-      <p class="section-subtitle">Explore my latest work from GitHub</p>
-      <div class="projects-grid" id="projectsGrid">
-        <!-- Projects will be dynamically loaded here -->
-        <div class="loading-spinner">
-          <div class="spinner"></div>
-          <p>Loading projects...</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section class="contact" id="contact">
-    <div class="section-container">
-      <h2 class="section-title">Get In Touch</h2>
-      <p class="section-subtitle">Let's work together on your next project</p>
-      <div class="contact-content">
-        <div class="contact-info">
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                <polyline points="22,6 12,13 2,6" />
-              </svg>
-            </div>
-            <div class="contact-details">
-              <h3>Email</h3>
-              <a href="mailto:barwaaqoapdinasir@gmail.com">barwaaqoapdinasir@gmail.com</a>
-            </div>
-          </div>
-          <div class="contact-card">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path
-                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-              </svg>
-            </div>
-            <div class="contact-details">
-              <h3>GitHub</h3>
-              <a href="https://github.com/barwaaqoapdinasir-AI" target="_blank">github.com/barwaaqoapdinasir-AI</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer class="footer">
-    <div class="footer-content">
-      <p>&copy; 2025 barwaaqoapdinasir. All rights reserved.</p>
-      <p>Built with passion and modern web technologies</p>
+    <div class="container footer-inner">
+      <a class="logo" href="#home">BA<span>.</span></a>
+      <p>© <span id="year"></span> Barwaaqo Apdinaasir. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
     </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
-
 </html>
